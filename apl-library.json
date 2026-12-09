@@ -1,20 +1,20 @@
 {
-  "name": "pyjarowinkler",
-  "package": "pyjarowinkler",
-  "version": "1.0.0",
-  "title": "مكتبة pyjarowinkler — مكتبة pyjarowinkler للغة APL للغة APL",
-  "description": "مكتبة pyjarowinkler للغة APL. كلمات عربية للغة APL تلف حزمة pyjarowinkler.",
-  "entry": "pyjarowinkler_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyjarowinkler"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyjarowinkler"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyjarowinkler"
+ "name": "pyjarowinkler",
+ "package": "pyjarowinkler",
+ "version": "1.0.0",
+ "title": "مكتبة pyjarowinkler للغة APL",
+ "description": "مكتبة pyjarowinkler للغة APL. كلمات عربية للغة APL تلف حزمة pyjarowinkler.",
+ "entry": "pyjarowinkler_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyjarowinkler"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyjarowinkler"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyjarowinkler"
 }
