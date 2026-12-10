@@ -3,7 +3,7 @@
  "package": "pyjarowinkler",
  "version": "1.0.0",
  "title": "مكتبة pyjarowinkler للغة APL",
- "description": "مكتبة pyjarowinkler للغة APL. كلمات عربية للغة APL تلف حزمة pyjarowinkler.",
+ "description": "قياس تشابه النصوص بطريقة Jaro-Winkler بأسماء عربية: المسافة والنسبة.",
  "entry": "pyjarowinkler_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
